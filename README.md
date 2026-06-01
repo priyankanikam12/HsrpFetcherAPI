@@ -131,7 +131,7 @@ GET /api/HsrpOrders?page=2&pageSize=50
 
 ```json
 "Scheduler": {
-  "FetchTimeUtc": "02:00",   ← Run at 2:00 AM UTC daily (7:30 AM IST)
+  "IntervalSeconds": 60,     ← Run at every minutes daily
   "RunOnStartup": true       ← Also fetch once when service starts
 }
 ```
