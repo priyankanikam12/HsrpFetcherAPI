@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "HsrpFetcher": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:6060",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://localhost:6060"
+    }
+  }
+}

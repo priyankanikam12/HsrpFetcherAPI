@@ -1,0 +1,53 @@
+# Build folders
+
+bin/
+obj/
+
+# VS Code
+
+.vscode/
+
+# User-specific files
+
+*.user
+*.suo
+
+# Logs
+
+*.log
+logs/
+
+# Environment files
+
+.env
+
+# NuGet
+
+*.nupkg
+packages/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Publish folder
+
+publish/
+
+# Temporary files
+
+tmp/
+temp/
+
+# Rider
+
+.idea/
+
+# Visual Studio
+
+.vs/
+
+# Node modules (if frontend added later)
+
+node_modules/

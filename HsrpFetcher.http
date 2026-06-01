@@ -1,0 +1,6 @@
+@HsrpFetcher_HostAddress = http://localhost:5097
+
+GET {{HsrpFetcher_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
